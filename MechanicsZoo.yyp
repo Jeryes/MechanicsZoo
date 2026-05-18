@@ -8,7 +8,7 @@
     "children":[],
     "name":"Default",
   },
-  "defaultScriptType":0,
+  "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"UI","folderPath":"folders/Objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -27,10 +27,12 @@
   "name":"MechanicsZoo",
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"obj_inventory","path":"objects/obj_inventory/obj_inventory.yy",},},
     {"id":{"name":"obj_menu_arrow_r","path":"objects/obj_menu_arrow_r/obj_menu_arrow_r.yy",},},
     {"id":{"name":"obj_menubox","path":"objects/obj_menubox/obj_menubox.yy",},},
     {"id":{"name":"obj_settings","path":"objects/obj_settings/obj_settings.yy",},},
     {"id":{"name":"rm_Menus","path":"rooms/rm_Menus/rm_Menus.yy",},},
+    {"id":{"name":"spr_menubox_berry","path":"sprites/spr_menubox_berry/spr_menubox_berry.yy",},},
     {"id":{"name":"spr_menubox_plain","path":"sprites/spr_menubox_plain/spr_menubox_plain.yy",},},
     {"id":{"name":"spr_ui_arrow_r","path":"sprites/spr_ui_arrow_r/spr_ui_arrow_r.yy",},},
   ],

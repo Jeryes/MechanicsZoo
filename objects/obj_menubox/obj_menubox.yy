@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_menubox_plain",
-    "path":"sprites/spr_menubox_plain/spr_menubox_plain.yy",
+    "name":"spr_menubox_berry",
+    "path":"sprites/spr_menubox_berry/spr_menubox_berry.yy",
   },
   "spriteMaskId":null,
   "visible":true,
